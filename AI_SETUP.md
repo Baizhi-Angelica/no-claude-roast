@@ -1,6 +1,6 @@
 # AI_SETUP.md — Agent Runbook for `no-claude-roast`
 
-> This file is written specifically for **AI coding agents** (Antigravity, Cursor, Codex, Gemini CLI, Windsurf, OpenCode, etc.). Follow these steps directly to install `no-claude-roast` into the user's website and repository.
+> This file is written specifically for **AI coding agents** (DeepSeekHarness, Workbuddy, Zcode, Antigravity, Cursor, Codex, Gemini CLI, Windsurf, OpenCode, etc.). Follow these steps directly to install `no-claude-roast` into the user's website and repository.
 
 ## Goal
 
