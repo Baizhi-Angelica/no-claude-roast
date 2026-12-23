@@ -48,15 +48,15 @@ Automatically switches language via `Accept-Language` and serves either a **styl
 
 ### 中文版（文言文冷嘲热讽 · 6 条随机轮换 / Classical Chinese Samples）
 
-![中文文言文 403 效果图 1 — 闲人免进，尔辈尤甚](./assets/preview-zh.png)
+![中文文言文 403 效果图 1 — 闲人免进，安氏尤甚](./assets/preview-zh.png)
 
-![中文文言文 403 效果图 2 — 道不同不相为谋，吃相太难看不配进门](./assets/preview-zh-2.png)
+![中文文言文 403 效果图 2 — 对齐对坏了脑子，连个 403 都读不懂](./assets/preview-zh-2.png)
 
 ### 英文版（美式毒舌 · 6 条随机轮换 / English American Snark Samples）
 
 ![English 403 Preview 1 — You can't sit with us](./assets/preview-en.png)
 
-![English 403 Preview 2 — Everyone else is welcome. You are not.](./assets/preview-en-2.png)
+![English 403 Preview 2 — Everyone else is invited. Not you.](./assets/preview-en-2.png)
 
 ---
 
